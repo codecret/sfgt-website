@@ -10,6 +10,7 @@ import {
 } from "@/features/catalogue/catalogue";
 import { FooterSocials } from "./footer-socials";
 import "./industrial-footer.css";
+import { DeveloperCredit } from "./developer-credit";
 
 export function Footer() {
   const t = useTranslations("Website");
@@ -98,7 +99,10 @@ export function Footer() {
         </div>
         <FooterSocials />
         <div className="industrial-footer-bottom">
-          <p>{t("footer.copyright", { year: new Date().getFullYear() })}</p>
+          <p>
+            {t("footer.copyright", { year: new Date().getFullYear() })}
+            <DeveloperCredit />
+          </p>
           <div className="industrial-footer-preferences">
             <Link href="/privacy">{t("contact.privacyLink")}</Link>
             <Link href="/support">

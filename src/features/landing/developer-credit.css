@@ -1,0 +1,28 @@
+.developer-credit {
+  display: block;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.developer-credit > a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.developer-credit > a:hover {
+  text-decoration-color: currentColor;
+}
+
+.developer-credit > a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .developer-credit > a {
+    transition: none;
+  }
+}

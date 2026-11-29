@@ -16,6 +16,7 @@ import { EnquiryForm } from "@/features/contact/components/enquiry-form";
 import { FooterSocials } from "./footer-socials";
 import { PremiumSketch } from "./premium-sketch";
 import "./premium-company.css";
+import { DeveloperCredit } from "./developer-credit";
 
 type LocaleProps = { locale: string };
 
@@ -306,6 +307,7 @@ export async function PremiumFooter({ locale }: LocaleProps) {
               year: new Date().getFullYear(),
               company: company.name,
             })}
+            <DeveloperCredit />
           </p>
           <div className="premium-footer-preferences">
             <Link href="/privacy">{contact("privacyLink")}</Link>
